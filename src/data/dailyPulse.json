@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "windowFromMonth": "2026-08",
   "windowToMonth": "2026-11",
-  "latestDealDate": null,
-  "recentCount": 0,
-  "newSincePrev": 0,
-  "prevCheckedAt": "2026-11-28",
+  "latestDealDate": "2026-11-28",
+  "recentCount": 63450,
+  "newSincePrev": 63450,
+  "prevCheckedAt": "2026-11-29",
   "guCount": 82
 }
