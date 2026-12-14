@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "scopeDays": 14,
   "mode": "merged",
-  "mergedFromDate": "2026-12-11",
-  "mergedToDate": "2026-12-13",
-  "newDealCount": 699,
-  "scopeDealCount": 2966,
+  "mergedFromDate": "2026-12-12",
+  "mergedToDate": "2026-12-14",
+  "newDealCount": 353,
+  "scopeDealCount": 2828,
   "nerf": [
     {
       "kind": "nerf",
@@ -49,72 +49,6 @@
       "lat": 37.65994837775177,
       "lng": 127.0268426379,
       "floor": 9,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "동두천시",
-      "dong": "지행동",
-      "apt": "송내주공1단지",
-      "areaM2": 59.56,
-      "band": "p19_25",
-      "priceKrw": 180000000,
-      "medianKrw": 142965380,
-      "pct": 0.2590460711537297,
-      "dealDate": "2026-12-05",
-      "maxKrw": 183000000,
-      "prevKrw": 151000000,
-      "prevDate": "2026-11-20",
-      "prevFloor": 15,
-      "pctVsPrev": 0.19205298013245034,
-      "windowMaxKrw": 175000000,
-      "lat": 37.89076353022509,
-      "lng": 127.0493982731577,
-      "floor": 2,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "고양시 일산동구",
-      "dong": "사리현동",
-      "apt": "동문3단지",
-      "areaM2": 84.6186,
-      "band": "p32_35",
-      "priceKrw": 300000000,
-      "medianKrw": 274717387,
-      "pct": 0.09203135366164501,
-      "dealDate": "2026-12-08",
-      "maxKrw": 275000000,
-      "prevKrw": 252000000,
-      "prevDate": "2026-11-12",
-      "prevFloor": 10,
-      "pctVsPrev": 0.19047619047619047,
-      "windowMaxKrw": 252000000,
-      "lat": 37.69891858031986,
-      "lng": 126.8476749727799,
-      "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "의정부시",
-      "dong": "신곡동",
-      "apt": "상록아이파크",
-      "areaM2": 84.15,
-      "band": "p32_35",
-      "priceKrw": 415000000,
-      "medianKrw": 360996750,
-      "pct": 0.14959483707263294,
-      "dealDate": "2026-12-09",
-      "maxKrw": 405000000,
-      "prevKrw": 350000000,
-      "prevDate": "2026-12-09",
-      "prevFloor": 16,
-      "pctVsPrev": 0.18571428571428572,
-      "windowMaxKrw": 400000000,
-      "lat": 37.75133536862785,
-      "lng": 127.0759121223642,
-      "floor": 15,
       "nearestSubwayM": null
     },
     {
@@ -231,28 +165,6 @@
       "kind": "nerf",
       "sigungu": "수원시 영통구",
       "dong": "영통동",
-      "apt": "황골마을주공1",
-      "areaM2": 59.99,
-      "band": "p19_25",
-      "priceKrw": 715000000,
-      "medianKrw": 612726805,
-      "pct": 0.16691483735561397,
-      "dealDate": "2026-12-09",
-      "maxKrw": 645000000,
-      "prevKrw": 648000000,
-      "prevDate": "2026-12-04",
-      "prevFloor": 5,
-      "pctVsPrev": 0.10339506172839506,
-      "windowMaxKrw": 710000000,
-      "lat": 37.26291263471496,
-      "lng": 127.0796263801132,
-      "floor": 9,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "수원시 영통구",
-      "dong": "영통동",
       "apt": "신나무실동보",
       "areaM2": 84.9,
       "band": "p32_35",
@@ -269,28 +181,6 @@
       "lat": 37.25095915311333,
       "lng": 127.0653033357722,
       "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "의왕시",
-      "dong": "오전동",
-      "apt": "백합벽산",
-      "areaM2": 49.86,
-      "band": "p19_25",
-      "priceKrw": 400000000,
-      "medianKrw": 366595689,
-      "pct": 0.09112030501809856,
-      "dealDate": "2026-12-04",
-      "maxKrw": 375000000,
-      "prevKrw": 365000000,
-      "prevDate": "2026-11-08",
-      "prevFloor": 14,
-      "pctVsPrev": 0.0958904109589041,
-      "windowMaxKrw": 383000000,
-      "lat": 37.35610972377964,
-      "lng": 126.9694790366334,
-      "floor": 3,
       "nearestSubwayM": null
     },
     {
@@ -335,28 +225,6 @@
       "lat": 37.70592721859636,
       "lng": 127.1856703841213,
       "floor": 14,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "nerf",
-      "sigungu": "부천시 원미구",
-      "dong": "중동",
-      "apt": "금강마을(주공)",
-      "areaM2": 41.85,
-      "band": "under18",
-      "priceKrw": 404000000,
-      "medianKrw": 374031715,
-      "pct": 0.08012230994903734,
-      "dealDate": "2026-12-10",
-      "maxKrw": 420000000,
-      "prevKrw": 370000000,
-      "prevDate": "2026-12-08",
-      "prevFloor": 3,
-      "pctVsPrev": 0.0918918918918919,
-      "windowMaxKrw": 445000000,
-      "lat": 37.50763688711606,
-      "lng": 126.7612425406596,
-      "floor": 4,
       "nearestSubwayM": null
     },
     {
@@ -539,28 +407,6 @@
   "buff": [
     {
       "kind": "buff",
-      "sigungu": "강서구",
-      "dong": "가양동",
-      "apt": "가양강나루현대",
-      "areaM2": 84.98,
-      "band": "p32_35",
-      "priceKrw": 965000000,
-      "medianKrw": 1363542866,
-      "pct": -0.2922848088884358,
-      "dealDate": "2026-11-30",
-      "maxKrw": 1335000000,
-      "prevKrw": 1290000000,
-      "prevDate": "2026-11-04",
-      "prevFloor": 3,
-      "pctVsPrev": -0.25193798449612403,
-      "windowMaxKrw": 1355000000,
-      "lat": 37.5607550796946,
-      "lng": 126.8569704563428,
-      "floor": 8,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "buff",
       "sigungu": "광명시",
       "dong": "광명동",
       "apt": "호반써밋그랜드에비뉴",
@@ -605,28 +451,6 @@
     },
     {
       "kind": "buff",
-      "sigungu": "송파구",
-      "dong": "방이동",
-      "apt": "원진아뜨리에",
-      "areaM2": 125.92,
-      "band": "over45",
-      "priceKrw": 1000000000,
-      "medianKrw": 1319199899,
-      "pct": -0.2419647691316265,
-      "dealDate": "2026-12-01",
-      "maxKrw": 1350000000,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": null,
-      "lat": 37.51446744506206,
-      "lng": 127.1183055039466,
-      "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "kind": "buff",
       "sigungu": "용인시 기흥구",
       "dong": "영덕동",
       "apt": "두진",
@@ -646,33 +470,53 @@
       "lng": 127.096142616945,
       "floor": 1,
       "nearestSubwayM": null
+    },
+    {
+      "kind": "buff",
+      "sigungu": "수원시 팔달구",
+      "dong": "매산로2가",
+      "apt": "대한대우",
+      "areaM2": 59.95,
+      "band": "p19_25",
+      "priceKrw": 490000000,
+      "medianKrw": 598161814,
+      "pct": -0.18082366922874152,
+      "dealDate": "2026-12-10",
+      "maxKrw": 549000000,
+      "prevKrw": 620000000,
+      "prevDate": "2026-11-27",
+      "prevFloor": 12,
+      "pctVsPrev": -0.20967741935483872,
+      "windowMaxKrw": 620000000,
+      "lat": 37.26506037589358,
+      "lng": 127.0045681176043,
+      "floor": 1,
+      "nearestSubwayM": null
+    },
+    {
+      "kind": "buff",
+      "sigungu": "화성시 동탄구",
+      "dong": "송동",
+      "apt": "동탄린스트라우스더레이크",
+      "areaM2": 98.9612,
+      "band": "p36_40",
+      "priceKrw": 1520000000,
+      "medianKrw": 1805821173,
+      "pct": -0.15827767293544742,
+      "dealDate": "2026-11-30",
+      "maxKrw": 1570000000,
+      "prevKrw": 1480000000,
+      "prevDate": "2026-11-25",
+      "prevFloor": 6,
+      "pctVsPrev": 0.02702702702702703,
+      "windowMaxKrw": 1720000000,
+      "lat": 37.17134653269413,
+      "lng": 127.1047161064511,
+      "floor": 31,
+      "nearestSubwayM": null
     }
   ],
   "major": [
-    {
-      "sigungu": "송파구",
-      "dong": "잠실동",
-      "apt": "주공아파트 5단지",
-      "areaM2": 82.61,
-      "priceKrw": 4095000000,
-      "dealDate": "2026-12-01",
-      "pct": -0.0867541301645935,
-      "buildYear": 1978,
-      "sampleCount": 13,
-      "totalSampleCount": 32,
-      "prevKrw": 4175000000,
-      "prevDate": "2026-11-19",
-      "prevFloor": 8,
-      "pctVsPrev": -0.019161676646706587,
-      "windowMaxKrw": 4625000000,
-      "windowMaxDate": "2025-12-26",
-      "windowMaxFloor": 11,
-      "refMaxPeriod": "1년",
-      "lat": 37.51552125373286,
-      "lng": 127.0947321586161,
-      "floor": 12,
-      "nearestSubwayM": null
-    },
     {
       "sigungu": "송파구",
       "dong": "잠실동",
@@ -695,30 +539,6 @@
       "lat": 37.51293085517571,
       "lng": 127.0814611876972,
       "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "강남구",
-      "dong": "도곡동",
-      "apt": "대림아크로빌",
-      "areaM2": 130.545,
-      "priceKrw": 2960000000,
-      "dealDate": "2026-12-04",
-      "pct": 0.01778880931101921,
-      "buildYear": 1999,
-      "sampleCount": 3,
-      "totalSampleCount": 6,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": 3000000000,
-      "windowMaxDate": "2026-02-05",
-      "windowMaxFloor": 17,
-      "refMaxPeriod": "1년",
-      "lat": 37.48811978200614,
-      "lng": 127.051076750896,
-      "floor": 37,
       "nearestSubwayM": null
     },
     {
@@ -770,126 +590,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "송파구",
-      "dong": "가락동",
-      "apt": "삼환",
-      "areaM2": 121.04,
-      "priceKrw": 2400000000,
-      "dealDate": "2026-12-04",
-      "pct": 0.06364162497592209,
-      "buildYear": 1984,
-      "sampleCount": 10,
-      "totalSampleCount": 22,
-      "prevKrw": 2290000000,
-      "prevDate": "2026-11-02",
-      "prevFloor": 3,
-      "pctVsPrev": 0.048034934497816595,
-      "windowMaxKrw": 2375000000,
-      "windowMaxDate": "2026-05-19",
-      "windowMaxFloor": 10,
-      "refMaxPeriod": "1년",
-      "lat": 37.49535701884207,
-      "lng": 127.1367711331632,
-      "floor": 10,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "구로구",
-      "dong": "신도림동",
-      "apt": "대림e-편한세상4",
-      "areaM2": 117.74,
-      "priceKrw": 2300000000,
-      "dealDate": "2026-12-03",
-      "pct": null,
-      "buildYear": 2003,
-      "sampleCount": null,
-      "totalSampleCount": null,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": null,
-      "windowMaxDate": null,
-      "windowMaxFloor": null,
-      "refMaxPeriod": null,
-      "lat": null,
-      "lng": null,
-      "floor": 11,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "동작구",
-      "dong": "사당동",
-      "apt": "이수푸르지오더프레티움",
-      "areaM2": 84.9885,
-      "priceKrw": 2260000000,
-      "dealDate": "2026-12-01",
-      "pct": -0.033361847733105215,
-      "buildYear": 2021,
-      "sampleCount": 7,
-      "totalSampleCount": 11,
-      "prevKrw": 2370000000,
-      "prevDate": "2026-10-07",
-      "prevFloor": 10,
-      "pctVsPrev": -0.046413502109704644,
-      "windowMaxKrw": 2350000000,
-      "windowMaxDate": "2026-07-08",
-      "windowMaxFloor": 3,
-      "refMaxPeriod": "1년",
-      "lat": 37.4928838172573,
-      "lng": 126.9804203901101,
-      "floor": 9,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "서초구",
-      "dong": "잠원동",
-      "apt": "신반포27",
-      "areaM2": 53.46,
-      "priceKrw": 2230000000,
-      "dealDate": "2026-12-04",
-      "pct": -0.18454621732484555,
-      "buildYear": 1985,
-      "sampleCount": 5,
-      "totalSampleCount": 6,
-      "prevKrw": 2250000000,
-      "prevDate": "2026-11-28",
-      "prevFloor": 5,
-      "pctVsPrev": -0.008888888888888889,
-      "windowMaxKrw": 3200000000,
-      "windowMaxDate": "2025-11-05",
-      "windowMaxFloor": 12,
-      "refMaxPeriod": "1년",
-      "lat": 37.5159282443055,
-      "lng": 127.009839756657,
-      "floor": 12,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "송파구",
-      "dong": "문정동",
-      "apt": "파크하비오",
-      "areaM2": 84.9072,
-      "priceKrw": 2200000000,
-      "dealDate": "2026-11-30",
-      "pct": 0.039477919908974694,
-      "buildYear": 2016,
-      "sampleCount": 9,
-      "totalSampleCount": 9,
-      "prevKrw": 2290000000,
-      "prevDate": "2026-11-15",
-      "prevFloor": 14,
-      "pctVsPrev": -0.039301310043668124,
-      "windowMaxKrw": 2100000000,
-      "windowMaxDate": "2026-01-29",
-      "windowMaxFloor": 9,
-      "refMaxPeriod": "1년",
-      "lat": 37.48035553536787,
-      "lng": 127.1234162809988,
-      "floor": 8,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "화성시 동탄구",
       "dong": "청계동",
       "apt": "더샵센트럴시티",
@@ -911,30 +611,6 @@
       "lat": 37.40021492913242,
       "lng": 126.9633003091651,
       "floor": 27,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "성남시 분당구",
-      "dong": "이매동",
-      "apt": "이매촌(삼성)",
-      "areaM2": 127.83,
-      "priceKrw": 2150000000,
-      "dealDate": "2026-11-30",
-      "pct": 0.013631994415296935,
-      "buildYear": 1994,
-      "sampleCount": 4,
-      "totalSampleCount": 12,
-      "prevKrw": 2300000000,
-      "prevDate": "2026-11-12",
-      "prevFloor": 18,
-      "pctVsPrev": -0.06521739130434782,
-      "windowMaxKrw": 2190000000,
-      "windowMaxDate": "2026-01-08",
-      "windowMaxFloor": 13,
-      "refMaxPeriod": "1년",
-      "lat": 37.40163012384383,
-      "lng": 127.1269734670533,
-      "floor": 8,
       "nearestSubwayM": null
     },
     {
@@ -986,54 +662,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "마포구",
-      "dong": "공덕동",
-      "apt": "래미안공덕5차",
-      "areaM2": 59.959,
-      "priceKrw": 1990000000,
-      "dealDate": "2026-12-01",
-      "pct": -0.005225276683842177,
-      "buildYear": 2011,
-      "sampleCount": 14,
-      "totalSampleCount": 24,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": 2030000000,
-      "windowMaxDate": "2026-02-19",
-      "windowMaxFloor": 12,
-      "refMaxPeriod": "1년",
-      "lat": 37.55075617163831,
-      "lng": 126.9521702794022,
-      "floor": 12,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "강동구",
-      "dong": "명일동",
-      "apt": "명일우성",
-      "areaM2": 84.93,
-      "priceKrw": 1960000000,
-      "dealDate": "2026-11-28",
-      "pct": -0.0483127420799534,
-      "buildYear": 1986,
-      "sampleCount": 4,
-      "totalSampleCount": 12,
-      "prevKrw": 1960000000,
-      "prevDate": "2026-10-29",
-      "prevFloor": 15,
-      "pctVsPrev": 0,
-      "windowMaxKrw": 2085000000,
-      "windowMaxDate": "2026-03-26",
-      "windowMaxFloor": 7,
-      "refMaxPeriod": "1년",
-      "lat": 37.5511352619284,
-      "lng": 127.1522953579915,
-      "floor": 6,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "강남구",
       "dong": "개포동",
       "apt": "성원대치2단지아파트",
@@ -1055,78 +683,6 @@
       "lat": 37.49464087709865,
       "lng": 127.0753846722352,
       "floor": 2,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "송파구",
-      "dong": "송파동",
-      "apt": "송파파밀리에더퍼스트",
-      "areaM2": 84.8357,
-      "priceKrw": 1870000000,
-      "dealDate": "2026-12-05",
-      "pct": null,
-      "buildYear": 2023,
-      "sampleCount": null,
-      "totalSampleCount": 7,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": null,
-      "windowMaxDate": null,
-      "windowMaxFloor": null,
-      "refMaxPeriod": null,
-      "lat": 37.50295279240716,
-      "lng": 127.1144624933576,
-      "floor": 6,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "성남시 수정구",
-      "dong": "창곡동",
-      "apt": "위례센트럴자이",
-      "areaM2": 59.83,
-      "priceKrw": 1845000000,
-      "dealDate": "2026-11-30",
-      "pct": 0.01948356987238245,
-      "buildYear": 2017,
-      "sampleCount": 4,
-      "totalSampleCount": 19,
-      "prevKrw": 1900000000,
-      "prevDate": "2026-10-30",
-      "prevFloor": 8,
-      "pctVsPrev": -0.02894736842105263,
-      "windowMaxKrw": 1870000000,
-      "windowMaxDate": "2026-05-17",
-      "windowMaxFloor": 5,
-      "refMaxPeriod": "1년",
-      "lat": 37.47297249687591,
-      "lng": 127.1389867883366,
-      "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "광진구",
-      "dong": "자양동",
-      "apt": "래미안프리미어팰리스",
-      "areaM2": 84.92,
-      "priceKrw": 1800000000,
-      "dealDate": "2026-11-27",
-      "pct": 0.05760559143478934,
-      "buildYear": 2017,
-      "sampleCount": 6,
-      "totalSampleCount": 7,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": 1690000000,
-      "windowMaxDate": "2026-05-28",
-      "windowMaxFloor": 24,
-      "refMaxPeriod": "1년",
-      "lat": 37.53774260268263,
-      "lng": 127.081527772519,
-      "floor": 23,
       "nearestSubwayM": null
     },
     {
@@ -1202,30 +758,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "서대문구",
-      "dong": "북가좌동",
-      "apt": "DMC래미안e편한세상",
-      "areaM2": 84.93,
-      "priceKrw": 1650000000,
-      "dealDate": "2026-12-06",
-      "pct": 0.012095021931077829,
-      "buildYear": 2012,
-      "sampleCount": 38,
-      "totalSampleCount": 60,
-      "prevKrw": 1695000000,
-      "prevDate": "2026-11-14",
-      "prevFloor": 17,
-      "pctVsPrev": -0.02654867256637168,
-      "windowMaxKrw": 1595000000,
-      "windowMaxDate": "2026-07-09",
-      "windowMaxFloor": 14,
-      "refMaxPeriod": "1년",
-      "lat": 37.57366693548401,
-      "lng": 126.9106776876623,
-      "floor": 23,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "성남시 분당구",
       "dong": "정자동",
       "apt": "한솔마을(6단지)(주공)",
@@ -1247,54 +779,6 @@
       "lat": 37.36481844858587,
       "lng": 127.1159207963034,
       "floor": 18,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "영등포구",
-      "dong": "양평동5가",
-      "apt": "양평한신",
-      "areaM2": 84.87,
-      "priceKrw": 1590000000,
-      "dealDate": "2026-12-09",
-      "pct": 0.008164830217072382,
-      "buildYear": 1996,
-      "sampleCount": 9,
-      "totalSampleCount": 28,
-      "prevKrw": 1540000000,
-      "prevDate": "2026-11-02",
-      "prevFloor": 2,
-      "pctVsPrev": 0.032467532467532464,
-      "windowMaxKrw": 1640000000,
-      "windowMaxDate": "2026-05-29",
-      "windowMaxFloor": 17,
-      "refMaxPeriod": "1년",
-      "lat": 37.54011631266724,
-      "lng": 126.892104528361,
-      "floor": 20,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "용인시 수지구",
-      "dong": "풍덕천동",
-      "apt": "래미안수지이스트파크",
-      "areaM2": 98.78,
-      "priceKrw": 1590000000,
-      "dealDate": "2026-12-05",
-      "pct": null,
-      "buildYear": 2015,
-      "sampleCount": null,
-      "totalSampleCount": 13,
-      "prevKrw": null,
-      "prevDate": null,
-      "prevFloor": null,
-      "pctVsPrev": null,
-      "windowMaxKrw": 1495000000,
-      "windowMaxDate": "2026-10-05",
-      "windowMaxFloor": 20,
-      "refMaxPeriod": "2개월",
-      "lat": 37.32970005441056,
-      "lng": 127.0999990002711,
-      "floor": 7,
       "nearestSubwayM": null
     },
     {
@@ -1443,9 +927,9 @@
     }
   ],
   "temp": {
-    "above": 215,
-    "below": 205,
-    "matched": 508
+    "above": 112,
+    "below": 95,
+    "matched": 257
   },
   "regionTemp": {
     "가평군": {
@@ -1465,38 +949,33 @@
     },
     "강북구": {
       "above": 0,
-      "below": 1,
-      "matched": 2
-    },
-    "강서구": {
-      "above": 2,
-      "below": 2,
-      "matched": 4
+      "below": 0,
+      "matched": 1
     },
     "계양구": {
-      "above": 6,
-      "below": 4,
-      "matched": 10
+      "above": 5,
+      "below": 0,
+      "matched": 5
     },
     "고양시 덕양구": {
-      "above": 6,
-      "below": 8,
-      "matched": 16
-    },
-    "고양시 일산동구": {
-      "above": 1,
+      "above": 2,
       "below": 3,
       "matched": 5
     },
+    "고양시 일산동구": {
+      "above": 0,
+      "below": 2,
+      "matched": 2
+    },
     "고양시 일산서구": {
-      "above": 2,
-      "below": 5,
-      "matched": 8
+      "above": 0,
+      "below": 2,
+      "matched": 3
     },
     "관악구": {
       "above": 2,
-      "below": 4,
-      "matched": 7
+      "below": 2,
+      "matched": 4
     },
     "광명시": {
       "above": 0,
@@ -1504,79 +983,59 @@
       "matched": 1
     },
     "광주시": {
-      "above": 3,
-      "below": 5,
-      "matched": 9
-    },
-    "구로구": {
-      "above": 0,
-      "below": 3,
-      "matched": 4
-    },
-    "구리시": {
-      "above": 1,
-      "below": 1,
-      "matched": 3
-    },
-    "군포시": {
-      "above": 8,
-      "below": 5,
-      "matched": 15
-    },
-    "금천구": {
-      "above": 1,
-      "below": 0,
-      "matched": 1
-    },
-    "김포시": {
-      "above": 5,
-      "below": 3,
-      "matched": 10
-    },
-    "남동구": {
-      "above": 4,
-      "below": 4,
-      "matched": 11
-    },
-    "남양주시": {
-      "above": 8,
-      "below": 11,
-      "matched": 21
-    },
-    "노원구": {
-      "above": 3,
-      "below": 7,
-      "matched": 10
-    },
-    "도봉구": {
-      "above": 4,
-      "below": 0,
-      "matched": 5
-    },
-    "동대문구": {
-      "above": 4,
-      "below": 3,
-      "matched": 8
-    },
-    "동두천시": {
       "above": 1,
       "below": 1,
       "matched": 2
     },
-    "동작구": {
+    "구리시": {
       "above": 0,
-      "below": 1,
+      "below": 0,
       "matched": 1
+    },
+    "군포시": {
+      "above": 5,
+      "below": 2,
+      "matched": 7
+    },
+    "김포시": {
+      "above": 4,
+      "below": 0,
+      "matched": 4
+    },
+    "남동구": {
+      "above": 3,
+      "below": 3,
+      "matched": 6
+    },
+    "남양주시": {
+      "above": 5,
+      "below": 5,
+      "matched": 10
+    },
+    "노원구": {
+      "above": 1,
+      "below": 5,
+      "matched": 6
+    },
+    "도봉구": {
+      "above": 3,
+      "below": 0,
+      "matched": 4
+    },
+    "동대문구": {
+      "above": 2,
+      "below": 2,
+      "matched": 5
     },
     "미추홀구": {
       "above": 0,
       "below": 1,
-      "matched": 3
+      "matched": 2
     },
     "부천시 소사구": {
-      "above": 2,
+      "above": 1,
       "below": 2,
-      "matched": 5
+      "matched": 3
     },
     "부천시 오정구": {
       "above": 1,
@@ -1584,64 +1043,49 @@
       "matched": 1
     },
     "부천시 원미구": {
-      "above": 9,
-      "below": 3,
-      "matched": 14
+      "above": 4,
+      "below": 1,
+      "matched": 5
     },
     "부평구": {
-      "above": 5,
-      "below": 2,
-      "matched": 8
-    },
-    "서대문구": {
-      "above": 0,
-      "below": 2,
+      "above": 1,
+      "below": 1,
       "matched": 2
     },
     "서초구": {
       "above": 0,
       "below": 1,
-      "matched": 2
+      "matched": 1
     },
     "성남시 분당구": {
       "above": 0,
-      "below": 2,
-      "matched": 3
-    },
-    "성남시 수정구": {
-      "above": 0,
       "below": 1,
-      "matched": 1
+      "matched": 2
     },
-    "성남시 중원구": {
+    "성북구": {
       "above": 2,
       "below": 2,
       "matched": 4
     },
-    "성북구": {
-      "above": 4,
-      "below": 3,
-      "matched": 8
-    },
     "송파구": {
-      "above": 4,
-      "below": 2,
-      "matched": 6
+      "above": 3,
+      "below": 0,
+      "matched": 3
     },
     "수원시 권선구": {
-      "above": 4,
-      "below": 9,
-      "matched": 17
+      "above": 2,
+      "below": 4,
+      "matched": 10
     },
     "수원시 영통구": {
-      "above": 10,
-      "below": 7,
-      "matched": 18
+      "above": 6,
+      "below": 5,
+      "matched": 12
     },
     "수원시 장안구": {
-      "above": 7,
+      "above": 4,
       "below": 2,
-      "matched": 13
+      "matched": 8
     },
     "수원시 팔달구": {
       "above": 0,
@@ -1649,9 +1093,9 @@
       "matched": 2
     },
     "시흥시": {
-      "above": 10,
-      "below": 5,
-      "matched": 19
+      "above": 5,
+      "below": 1,
+      "matched": 7
     },
     "안산시 단원구": {
       "above": 3,
@@ -1664,9 +1108,9 @@
       "matched": 3
     },
     "안성시": {
-      "above": 4,
-      "below": 3,
-      "matched": 10
+      "above": 3,
+      "below": 2,
+      "matched": 7
     },
     "안양시 동안구": {
       "above": 0,
@@ -1674,14 +1118,14 @@
       "matched": 3
     },
     "안양시 만안구": {
-      "above": 6,
-      "below": 4,
-      "matched": 10
+      "above": 2,
+      "below": 1,
+      "matched": 3
     },
     "양주시": {
-      "above": 3,
-      "below": 2,
-      "matched": 7
+      "above": 2,
+      "below": 1,
+      "matched": 4
     },
     "양천구": {
       "above": 1,
@@ -1694,59 +1138,59 @@
       "matched": 1
     },
     "여주시": {
-      "above": 1,
-      "below": 2,
-      "matched": 3
+      "above": 0,
+      "below": 1,
+      "matched": 1
     },
     "연수구": {
-      "above": 3,
-      "below": 7,
-      "matched": 10
-    },
-    "영등포구": {
       "above": 2,
-      "below": 1,
+      "below": 3,
       "matched": 5
     },
+    "영등포구": {
+      "above": 0,
+      "below": 0,
+      "matched": 2
+    },
     "오산시": {
-      "above": 3,
-      "below": 5,
-      "matched": 10
-    },
-    "용인시 기흥구": {
-      "above": 8,
-      "below": 7,
-      "matched": 18
-    },
-    "용인시 수지구": {
-      "above": 4,
-      "below": 3,
-      "matched": 9
-    },
-    "용인시 처인구": {
-      "above": 8,
-      "below": 4,
-      "matched": 15
-    },
-    "은평구": {
       "above": 0,
       "below": 2,
       "matched": 3
     },
-    "의왕시": {
+    "용인시 기흥구": {
+      "above": 1,
+      "below": 4,
+      "matched": 8
+    },
+    "용인시 수지구": {
+      "above": 2,
+      "below": 3,
+      "matched": 6
+    },
+    "용인시 처인구": {
       "above": 3,
+      "below": 2,
+      "matched": 7
+    },
+    "은평구": {
+      "above": 0,
+      "below": 2,
+      "matched": 2
+    },
+    "의왕시": {
+      "above": 2,
       "below": 1,
-      "matched": 4
+      "matched": 3
     },
     "의정부시": {
-      "above": 8,
-      "below": 4,
-      "matched": 17
+      "above": 2,
+      "below": 2,
+      "matched": 9
     },
     "이천시": {
-      "above": 4,
+      "above": 2,
       "below": 0,
-      "matched": 5
+      "matched": 2
     },
     "중구": {
       "above": 0,
@@ -1754,78 +1198,68 @@
       "matched": 1
     },
     "파주시": {
-      "above": 5,
-      "below": 8,
-      "matched": 15
+      "above": 4,
+      "below": 4,
+      "matched": 8
     },
     "평택시": {
-      "above": 2,
-      "below": 14,
-      "matched": 20
-    },
-    "포천시": {
-      "above": 2,
-      "below": 1,
-      "matched": 3
+      "above": 1,
+      "below": 3,
+      "matched": 7
     },
     "하남시": {
       "above": 1,
       "below": 1,
       "matched": 4
     },
-    "화성시 남양구": {
-      "above": 1,
-      "below": 0,
-      "matched": 1
-    },
     "화성시 동탄구": {
-      "above": 9,
-      "below": 9,
-      "matched": 24
+      "above": 6,
+      "below": 5,
+      "matched": 16
     },
     "화성시 병점구": {
-      "above": 8,
-      "below": 1,
-      "matched": 11
+      "above": 7,
+      "below": 0,
+      "matched": 9
     },
     "화성시 향남구": {
-      "above": 3,
-      "below": 4,
-      "matched": 7
+      "above": 2,
+      "below": 3,
+      "matched": 5
     }
   },
   "weakRegions": [
     {
-      "sigungu": "고양시 일산서구",
-      "avgPct": -0.028010937448837217,
+      "sigungu": "용인시 기흥구",
+      "avgPct": -0.04106642678017651,
       "count": 8
     },
     {
-      "sigungu": "광주시",
-      "avgPct": -0.02675813288006225,
-      "count": 9
+      "sigungu": "노원구",
+      "avgPct": -0.025422851722199297,
+      "count": 6
     },
     {
-      "sigungu": "연수구",
-      "avgPct": -0.026446917813095144,
-      "count": 10
+      "sigungu": "동대문구",
+      "avgPct": -0.020243676951126884,
+      "count": 5
     }
   ],
   "strongRegions": [
     {
-      "sigungu": "도봉구",
-      "avgPct": 0.08498589902947787,
+      "sigungu": "계양구",
+      "avgPct": 0.08038515197362965,
       "count": 5
     },
     {
       "sigungu": "안성시",
-      "avgPct": 0.06476621219830465,
-      "count": 10
+      "avgPct": 0.05481242381479191,
+      "count": 7
     },
     {
-      "sigungu": "송파구",
-      "avgPct": 0.05825138098142519,
-      "count": 6
+      "sigungu": "화성시 병점구",
+      "avgPct": 0.05455498871967769,
+      "count": 9
     }
   ],
   "cancellations": [
@@ -1838,17 +1272,6 @@
       "dealDate": "2026-12-09",
       "wasTopInWindow": true,
       "floor": 20,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "수원시 영통구",
-      "dong": "영통동",
-      "apt": "청명마을삼성",
-      "areaM2": 92.233,
-      "priceKrw": 829000000,
-      "dealDate": "2026-11-09",
-      "wasTopInWindow": true,
-      "floor": 1,
       "nearestSubwayM": null
     },
     {
@@ -1893,17 +1316,6 @@
       "dealDate": "2026-10-24",
       "wasTopInWindow": false,
       "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "성남시 분당구",
-      "dong": "서현동",
-      "apt": "시범한양",
-      "areaM2": 59.13,
-      "priceKrw": 1860000000,
-      "dealDate": "2026-11-07",
-      "wasTopInWindow": false,
-      "floor": 7,
       "nearestSubwayM": null
     },
     {
@@ -1962,17 +1374,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "노원구",
-      "dong": "월계동",
-      "apt": "동신",
-      "areaM2": 71.94,
-      "priceKrw": 1010000000,
-      "dealDate": "2026-11-14",
-      "wasTopInWindow": false,
-      "floor": 7,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "동대문구",
       "dong": "청량리동",
       "apt": "한신",
@@ -2006,39 +1407,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "하남시",
-      "dong": "신장동",
-      "apt": "동일하이빌",
-      "areaM2": 84.87,
-      "priceKrw": 865000000,
-      "dealDate": "2026-10-07",
-      "wasTopInWindow": false,
-      "floor": 11,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "계양구",
-      "dong": "작전동",
-      "apt": "힐스테이트자이계양",
-      "areaM2": 84.53,
-      "priceKrw": 859500000,
-      "dealDate": "2026-10-24",
-      "wasTopInWindow": false,
-      "floor": 23,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "수원시 권선구",
-      "dong": "서둔동",
-      "apt": "힐스테이트수원파크포레",
-      "areaM2": 84.9541,
-      "priceKrw": 855000000,
-      "dealDate": "2026-10-07",
-      "wasTopInWindow": false,
-      "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "계양구",
       "dong": "작전동",
       "apt": "힐스테이트자이계양",
@@ -2047,17 +1415,6 @@
       "dealDate": "2026-11-12",
       "wasTopInWindow": false,
       "floor": 21,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "구리시",
-      "dong": "인창동",
-      "apt": "주공6",
-      "areaM2": 58.14,
-      "priceKrw": 810000000,
-      "dealDate": "2026-11-26",
-      "wasTopInWindow": false,
-      "floor": 8,
       "nearestSubwayM": null
     },
     {
@@ -2116,50 +1473,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "부천시 원미구",
-      "dong": "중동",
-      "apt": "팰리스카운티",
-      "areaM2": 59.9798,
-      "priceKrw": 620000000,
-      "dealDate": "2026-10-12",
-      "wasTopInWindow": false,
-      "floor": 25,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "수원시 장안구",
-      "dong": "송죽동",
-      "apt": "수원아너스빌위즈",
-      "areaM2": 59.985,
-      "priceKrw": 600000000,
-      "dealDate": "2026-10-07",
-      "wasTopInWindow": false,
-      "floor": 18,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "부천시 원미구",
-      "dong": "중동",
-      "apt": "덕유마을(주공4)",
-      "areaM2": 59.98,
-      "priceKrw": 592500000,
-      "dealDate": "2026-12-09",
-      "wasTopInWindow": false,
-      "floor": 4,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "군포시",
-      "dong": "금정동",
-      "apt": "율곡",
-      "areaM2": 51.66,
-      "priceKrw": 590000000,
-      "dealDate": "2026-10-31",
-      "wasTopInWindow": false,
-      "floor": 17,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "파주시",
       "dong": "야당동",
       "apt": "한빛마을9단지롯데캐슬1차",
@@ -2193,17 +1506,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "용인시 처인구",
-      "dong": "역북동",
-      "apt": "보성",
-      "areaM2": 84.42,
-      "priceKrw": 463000000,
-      "dealDate": "2026-12-10",
-      "wasTopInWindow": false,
-      "floor": 16,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "남양주시",
       "dong": "호평동",
       "apt": "호평현대아이파크아파트",
@@ -2228,45 +1530,12 @@
     {
       "sigungu": "의정부시",
       "dong": "신곡동",
-      "apt": "장암현대2",
-      "areaM2": 82.34,
-      "priceKrw": 420000000,
-      "dealDate": "2026-11-03",
-      "wasTopInWindow": false,
-      "floor": 13,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "의정부시",
-      "dong": "신곡동",
       "apt": "신명",
       "areaM2": 134.497,
       "priceKrw": 399000000,
       "dealDate": "2026-11-30",
       "wasTopInWindow": false,
       "floor": 18,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "의정부시",
-      "dong": "민락동",
-      "apt": "송산대우푸르지오",
-      "areaM2": 84.973,
-      "priceKrw": 385000000,
-      "dealDate": "2026-12-01",
-      "wasTopInWindow": false,
-      "floor": 20,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "양주시",
-      "dong": "옥정동",
-      "apt": "양주옥정신도시디에트르에듀포레",
-      "areaM2": 75.1911,
-      "priceKrw": 385000000,
-      "dealDate": "2026-10-03",
-      "wasTopInWindow": false,
-      "floor": 1,
       "nearestSubwayM": null
     },
     {
@@ -2314,17 +1583,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "평택시",
-      "dong": "칠원동",
-      "apt": "평택지제역동문굿모닝힐맘시티2단지",
-      "areaM2": 84.9718,
-      "priceKrw": 348000000,
-      "dealDate": "2026-12-04",
-      "wasTopInWindow": false,
-      "floor": 23,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "화성시 남양구",
       "dong": "남양읍 신남리",
       "apt": "화성시청역서희스타힐스4차숲속마을",
@@ -2347,17 +1605,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "양평군",
-      "dong": "강상면 병산리",
-      "apt": "양평현대성우(3단지)",
-      "areaM2": 104.7088,
-      "priceKrw": 335000000,
-      "dealDate": "2026-10-06",
-      "wasTopInWindow": false,
-      "floor": 5,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "안양시 만안구",
       "dong": "안양동",
       "apt": "엠씨티",
@@ -2366,17 +1613,6 @@
       "dealDate": "2026-10-31",
       "wasTopInWindow": false,
       "floor": 15,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "남양주시",
-      "dong": "진접읍 부평리",
-      "apt": "진접스타힐스",
-      "areaM2": 59.9739,
-      "priceKrw": 328000000,
-      "dealDate": "2026-11-02",
-      "wasTopInWindow": false,
-      "floor": 3,
       "nearestSubwayM": null
     },
     {
@@ -2402,17 +1638,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "안양시 만안구",
-      "dong": "안양동",
-      "apt": "율목주공",
-      "areaM2": 49.85,
-      "priceKrw": 320000000,
-      "dealDate": "2026-11-19",
-      "wasTopInWindow": false,
-      "floor": 10,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "안산시 상록구",
       "dong": "성포동",
       "apt": "예술인",
@@ -2432,50 +1657,6 @@
       "dealDate": "2026-10-09",
       "wasTopInWindow": false,
       "floor": 9,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "부천시 원미구",
-      "dong": "중동",
-      "apt": "한라마을(주공2)",
-      "areaM2": 41.85,
-      "priceKrw": 298000000,
-      "dealDate": "2026-09-18",
-      "wasTopInWindow": false,
-      "floor": 7,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "수원시 장안구",
-      "dong": "정자동",
-      "apt": "동신1단지",
-      "areaM2": 56.71,
-      "priceKrw": 280000000,
-      "dealDate": "2026-10-23",
-      "wasTopInWindow": false,
-      "floor": 3,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "김포시",
-      "dong": "감정동",
-      "apt": "푸른마을(신안)",
-      "areaM2": 68.931,
-      "priceKrw": 272500000,
-      "dealDate": "2026-09-01",
-      "wasTopInWindow": false,
-      "floor": 12,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "의정부시",
-      "dong": "산곡동",
-      "apt": "고산센트레빌엔에이치에프",
-      "areaM2": 59.94,
-      "priceKrw": 260000000,
-      "dealDate": "2026-10-21",
-      "wasTopInWindow": false,
-      "floor": 14,
       "nearestSubwayM": null
     },
     {
@@ -2523,17 +1704,6 @@
       "nearestSubwayM": null
     },
     {
-      "sigungu": "시흥시",
-      "dong": "장곡동",
-      "apt": "진말삼환한진아파트",
-      "areaM2": 59.58,
-      "priceKrw": 230000000,
-      "dealDate": "2026-12-07",
-      "wasTopInWindow": false,
-      "floor": 12,
-      "nearestSubwayM": null
-    },
-    {
       "sigungu": "안성시",
       "dong": "공도읍 진사리",
       "apt": "우림루미아트",
@@ -2553,17 +1723,6 @@
       "dealDate": "2026-11-08",
       "wasTopInWindow": false,
       "floor": 17,
-      "nearestSubwayM": null
-    },
-    {
-      "sigungu": "남동구",
-      "dong": "간석동",
-      "apt": "삼익목화",
-      "areaM2": 57.78,
-      "priceKrw": 150000000,
-      "dealDate": "2026-12-08",
-      "wasTopInWindow": false,
-      "floor": 3,
       "nearestSubwayM": null
     },
     {
@@ -2591,90 +1750,85 @@
   ],
   "busiestRegions": [
     {
-      "sigungu": "평택시",
-      "count": 30
+      "sigungu": "화성시 동탄구",
+      "count": 16
     },
     {
       "sigungu": "남양주시",
-      "count": 29
+      "count": 14
     },
     {
-      "sigungu": "시흥시",
-      "count": 25
+      "sigungu": "의정부시",
+      "count": 13
     }
   ],
   "regionCounts": {
     "가평군": 1,
-    "강남구": 4,
+    "강남구": 1,
     "강동구": 1,
-    "강북구": 5,
-    "강서구": 15,
-    "계양구": 13,
-    "고양시 덕양구": 20,
-    "고양시 일산동구": 8,
-    "고양시 일산서구": 12,
-    "관악구": 8,
+    "강북구": 3,
+    "강서구": 6,
+    "계양구": 7,
+    "고양시 덕양구": 8,
+    "고양시 일산동구": 4,
+    "고양시 일산서구": 5,
+    "관악구": 4,
     "광명시": 2,
-    "광주시": 10,
-    "구로구": 6,
-    "구리시": 5,
-    "군포시": 16,
-    "금천구": 2,
-    "김포시": 15,
-    "남동구": 19,
-    "남양주시": 29,
-    "노원구": 12,
-    "도봉구": 9,
-    "동대문구": 9,
-    "동두천시": 3,
-    "동작구": 1,
-    "마포구": 4,
-    "미추홀구": 10,
-    "부천시 소사구": 15,
-    "부천시 오정구": 2,
-    "부천시 원미구": 14,
-    "부평구": 9,
-    "서대문구": 4,
-    "서초구": 2,
-    "성남시 분당구": 6,
-    "성남시 수정구": 2,
-    "성남시 중원구": 5,
-    "성북구": 9,
-    "송파구": 8,
-    "수원시 권선구": 20,
-    "수원시 영통구": 18,
-    "수원시 장안구": 15,
+    "광주시": 3,
+    "구로구": 1,
+    "구리시": 3,
+    "군포시": 7,
+    "금천구": 1,
+    "김포시": 5,
+    "남동구": 9,
+    "남양주시": 14,
+    "노원구": 8,
+    "도봉구": 6,
+    "동대문구": 5,
+    "마포구": 2,
+    "미추홀구": 7,
+    "부천시 소사구": 12,
+    "부천시 오정구": 1,
+    "부천시 원미구": 5,
+    "부평구": 3,
+    "서초구": 1,
+    "성남시 분당구": 5,
+    "성남시 수정구": 1,
+    "성북구": 4,
+    "송파구": 3,
+    "수원시 권선구": 12,
+    "수원시 영통구": 12,
+    "수원시 장안구": 9,
     "수원시 팔달구": 3,
-    "시흥시": 25,
+    "시흥시": 10,
     "안산시 단원구": 5,
     "안산시 상록구": 7,
-    "안성시": 11,
-    "안양시 동안구": 4,
-    "안양시 만안구": 14,
-    "양주시": 10,
+    "안성시": 7,
+    "안양시 동안구": 3,
+    "안양시 만안구": 5,
+    "양주시": 5,
     "양천구": 5,
-    "양평군": 3,
-    "여주시": 4,
-    "연수구": 18,
-    "연천군": 2,
-    "영등포구": 6,
-    "오산시": 10,
-    "용인시 기흥구": 23,
-    "용인시 수지구": 10,
-    "용인시 처인구": 18,
-    "은평구": 10,
-    "의왕시": 4,
-    "의정부시": 25,
-    "이천시": 9,
+    "양평군": 1,
+    "여주시": 1,
+    "연수구": 8,
+    "연천군": 1,
+    "영등포구": 3,
+    "오산시": 3,
+    "용인시 기흥구": 11,
+    "용인시 수지구": 6,
+    "용인시 처인구": 8,
+    "은평구": 3,
+    "의왕시": 3,
+    "의정부시": 13,
+    "이천시": 4,
     "중구": 1,
-    "파주시": 16,
-    "평택시": 30,
-    "포천시": 5,
+    "파주시": 8,
+    "평택시": 11,
     "하남시": 5,
-    "화성시 남양구": 4,
-    "화성시 동탄구": 25,
-    "화성시 병점구": 11,
-    "화성시 향남구": 8
+    "화성시 남양구": 1,
+    "화성시 동탄구": 16,
+    "화성시 병점구": 9,
+    "화성시 향남구": 6
   },
   "headlines": {
     "top": {
