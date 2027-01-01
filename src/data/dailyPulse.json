@@ -2,9 +2,9 @@
   "checkedAt": "2027-01-01",
   "windowFromMonth": "2026-10",
   "windowToMonth": "2027-01",
-  "latestDealDate": null,
-  "recentCount": 0,
-  "newSincePrev": null,
-  "prevCheckedAt": "2026-12-31",
+  "latestDealDate": "2026-12-31",
+  "recentCount": 46850,
+  "newSincePrev": 46850,
+  "prevCheckedAt": "2027-01-01",
   "guCount": 82
 }
